@@ -2,20 +2,22 @@
 
 AtestApp es una aplicación independiente de NudleTek para preparar carátulas, anexos y actas de inspección ocular. Es un proyecto en desarrollo, sin carácter oficial.
 
-**La primera descarga pública para Windows está en preparación.** Mientras tanto, puedes [abrir AtestApp en el navegador](https://atestapp.nudletek.com/).
+**[Descargar AtestApp v0.6.6 para Windows x64 (EXE)](https://github.com/NudleTek/AtestApp-Releases/releases/download/v0.6.6/AtestApp-v0.6.6.exe)** · [Descargar ZIP con documentación](https://github.com/NudleTek/AtestApp-Releases/releases/download/v0.6.6/AtestApp-v0.6.6.zip)
+
+[Notas de la versión](https://github.com/NudleTek/AtestApp-Releases/releases/tag/v0.6.6) · [Huellas SHA-256](https://github.com/NudleTek/AtestApp-Releases/releases/download/v0.6.6/SHA256SUMS.txt)
 
 [Versiones de Windows](https://github.com/NudleTek/AtestApp-Releases/releases) · [Aplicación web](https://atestapp.nudletek.com/)
 
 ## Qué archivo elegir
 
-Cuando haya una versión disponible, abre su apartado **Assets** en GitHub.
+Elige una de las dos descargas. En la página de cada versión también las encontrarás en **Assets**.
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| **AtestApp vX.X.X.exe** | Aplicación portable para Windows x64. Requiere Microsoft Edge WebView2 Evergreen. |
-| **AtestApp vX.X.X.zip** | Incluye el mismo programa, la guía y las licencias. Extrae su contenido antes de abrirlo. |
+| **AtestApp-vX.X.X.exe** | Aplicación portable para Windows x64. Requiere Microsoft Edge WebView2 Evergreen. |
+| **AtestApp-vX.X.X.zip** | Incluye el mismo programa, la guía y las licencias. Extrae su contenido antes de abrirlo. |
 
-GitHub puede sustituir el espacio del nombre por un punto o guion. Los enlaces **Source code** de GitHub descargan el contenido de este repositorio de distribución y no incluyen la aplicación.
+Los enlaces **Source code** de GitHub descargan el contenido de este repositorio de distribución y no incluyen la aplicación.
 
 ## Primer uso
 
@@ -35,7 +37,7 @@ Guarda la clave de recuperación separada del dispositivo y conserva una copia c
 
 Guarda el trabajo, comprueba la copia de seguridad y cierra AtestApp antes de sustituir el ejecutable. Conserva las carpetas de los perfiles. Abre la versión nueva y revisa tus Unidades y borradores antes de retirar la anterior.
 
-Las versiones privadas 0.6.0 y 0.6.5 requieren una primera sustitución manual. La verificación de actualizaciones de AtestApp mediante Ed25519 es independiente de la firma de Windows. SmartScreen puede mostrar una advertencia.
+Las versiones privadas 0.6.0 y 0.6.5 requieren una primera sustitución manual. A partir de la 0.6.6, AtestApp puede comprobar si hay una versión nueva y verificar el archivo antes de guardarlo. La sustitución del EXE sigue siendo manual. La verificación de actualizaciones de AtestApp mediante Ed25519 es independiente de la firma de Windows. SmartScreen puede mostrar una advertencia.
 
 ## Contacto
 
